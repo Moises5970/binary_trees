@@ -46,8 +46,8 @@ try {
 
   //buscar
   console.log("Buscar 40: ", abb.buscar(40));
-  console.log("Buscar 40: ", abb.buscar(70));
-  console.log("Buscar 40: ", abb.buscar(20));
+  console.log("Buscar 70: ", abb.buscar(70));
+  console.log("Buscar 20: ", abb.buscar(20));
 
   //eiliminar 40
   console.log("Eliminar 70 y 20");

@@ -182,7 +182,7 @@ eliminarPorPrioridad(prioridad) {
     if (!nodo) return;
 
     // primero derecha (prioridades bajas)
-    this._recorrerDesc(nodo.derecho, lista);
+    this._recorrerDesc(nodo.izquierdo, lista);
 
     lista.push({
       id: nodo.id,
@@ -191,7 +191,7 @@ eliminarPorPrioridad(prioridad) {
     });
 
     // luego izquierda
-    this._recorrerDesc(nodo.izquierdo, lista);
+    this._recorrerDesc(nodo.derecho, lista);
   }
 
   // imprimir árbol
